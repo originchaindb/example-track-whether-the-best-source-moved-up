@@ -1,0 +1,21 @@
+[
+  [
+    {
+      "id": "Setup",
+      "gain": 3
+    },
+    {
+      "id": "Export",
+      "gain": 3
+    },
+    {
+      "id": "Updates",
+      "gain": -2
+    }
+  ],
+  [
+    {
+      "id": "Updates"
+    }
+  ]
+]

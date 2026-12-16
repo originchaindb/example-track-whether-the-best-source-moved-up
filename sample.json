@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Setup",
+    "old_rank": 5,
+    "new_rank": 2
+  },
+  {
+    "id": "Updates",
+    "old_rank": 1,
+    "new_rank": 3
+  },
+  {
+    "id": "Export",
+    "old_rank": 4,
+    "new_rank": 1
+  }
+]
