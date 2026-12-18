@@ -1,6 +1,6 @@
 # Track whether the best source moved up
 
-**Product documentation** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#4003) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#track-whether-the-best-source-moved-up)
+**Product documentation** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#4003)
 
 **What disappeared from the first screen?** A documentation app shows only two suggestions before scrolling. An update can improve average rank while pushing one essential article out of view.
 
